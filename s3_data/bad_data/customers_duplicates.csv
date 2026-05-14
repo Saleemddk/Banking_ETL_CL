@@ -1,0 +1,6 @@
+customer_id,first_name,last_name,email,kyc_status
+C001,John,Smith,john.smith@email.com,VERIFIED
+C001,John,Smith,john.smith@email.com,VERIFIED
+C002,Sarah,Chen,s.chen@email.com,VERIFIED
+C002,Sarah,Chen,s.chen@email.com,VERIFIED
+C003,Mike,Jones,m.jones@email.com,PENDING

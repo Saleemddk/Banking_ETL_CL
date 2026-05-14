@@ -1,0 +1,4 @@
+transaction_id,account_id,amount,transaction_date,transaction_type
+T901,A001,one thousand,2024-01-01,DEBIT
+T902,A002,250.00,not-a-date,CREDIT
+T903,A003,-99.99,2024-01-01,UNKNOWN_TYPE

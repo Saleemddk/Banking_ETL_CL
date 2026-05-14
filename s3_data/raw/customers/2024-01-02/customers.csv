@@ -1,0 +1,22 @@
+customer_id,first_name,last_name,email,phone,date_of_birth,address,city,state,zip_code,kyc_status,created_date,source_system
+C001,John,Smith,john.smith@email.com,555-0101,1985-03-15,123 Main St,New York,NY,10001,VERIFIED,2020-01-15,CRM
+C002,Sarah,Chen,sarah.chen.new@gmail.com,555-0102,1990-07-22,456 Oak Ave,Los Angeles,CA,90001,VERIFIED,2020-02-20,CRM
+C003,Michael,Johnson,m.johnson@email.com,555-9999,2024 New Address Blvd,Chicago,IL,60601,VERIFIED,2020-03-10,CRM
+C004,Emily,Davis,e.davis@email.com,555-0104,1992-04-30,321 Elm St,Houston,TX,77001,VERIFIED,2020-04-05,CRM
+C005,Robert,Wilson,r.wilson@email.com,555-0105,1975-09-14,654 Maple Dr,Phoenix,AZ,85001,VERIFIED,2020-05-12,CRM
+C006,Jennifer,Martinez,j.martinez@email.com,555-0106,1988-12-03,987 Cedar Ln,Philadelphia,PA,19101,PENDING,2020-06-08,CRM
+C007,William,Anderson,w.anderson@email.com,555-0107,1965-06-25,147 Birch Ave,San Antonio,TX,78201,VERIFIED,2020-07-22,CRM
+C008,Jessica,Taylor,j.taylor@email.com,555-0108,1983-02-17,258 Spruce St,San Diego,CA,92101,VERIFIED,2020-08-15,CRM
+C009,David,Thomas,d.thomas@email.com,555-0109,1970-08-09,369 Walnut Rd,Dallas,TX,75201,VERIFIED,2020-09-01,CRM
+C010,Ashley,Jackson,a.jackson@email.com,555-0110,1995-01-28,741 Hickory Ln,San Jose,CA,95101,PENDING,2020-10-18,CRM
+C011,James,White,j.white@email.com,555-0111,1980-05-11,852 Poplar Ave,Austin,TX,78701,VERIFIED,2020-11-05,CRM
+C012,Amanda,Harris,a.harris@email.com,555-0112,1987-10-16,963 Willow Dr,Jacksonville,FL,32201,VERIFIED,2020-12-20,CRM
+C013,Christopher,Clark,c.clark@email.com,555-0113,1973-03-27,159 Aspen Ct,Fort Worth,TX,76101,VERIFIED,2021-01-10,CRM
+C014,Stephanie,Lewis,s.lewis@email.com,555-0114,1991-07-04,357 Magnolia St,Columbus,OH,43201,PENDING,2021-02-14,CRM
+C015,Matthew,Robinson,m.robinson@email.com,555-0115,1984-11-19,486 Sycamore Rd,Charlotte,NC,28201,VERIFIED,2021-03-22,CRM
+C016,Nicole,Walker,n.walker@email.com,555-0116,1977-04-08,624 Dogwood Ave,Indianapolis,IN,46201,VERIFIED,2021-04-11,CRM
+C017,Andrew,Hall,a.hall@email.com,555-0117,1993-08-23,753 Chestnut Blvd,San Francisco,CA,94101,VERIFIED,2021-05-28,CRM
+C018,Brittany,Allen,b.allen@email.com,555-0118,1986-01-14,861 Redwood Dr,Seattle,WA,98101,PENDING,2021-06-15,CRM
+C019,Joshua,Young,j.young@email.com,555-0119,1971-06-30,924 Fir St,Denver,CO,80201,VERIFIED,2021-07-04,CRM
+C020,Melissa,Hernandez,m.hernandez@email.com,555-0120,1989-09-05,135 Palm Ave,Nashville,TN,37201,VERIFIED,2021-08-19,CRM
+C021,Kevin,Park,k.park@email.com,555-0121,1998-03-12,200 New Customer Rd,Miami,FL,33101,VERIFIED,2024-01-02,CRM

@@ -1,0 +1,5 @@
+customer_id,first_name,last_name,email,phone,date_of_birth,kyc_status
+,Alice,Null,alice@email.com,555-9001,1990-01-01,VERIFIED
+C901,Bob,Good,bob@email.com,555-9002,1985-06-15,VERIFIED
+,Carol,Null,,555-9003,not-a-date,PENDING
+C902,Dave,Good,dave@email.com,555-9004,1978-11-20,VERIFIED

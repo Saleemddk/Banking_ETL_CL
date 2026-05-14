@@ -1,0 +1,6 @@
+branch_id,branch_name,branch_code,address,city,state,zip_code,phone,manager_name,open_date,source_system
+BR001,Manhattan Main,MAN001,100 Wall St,New York,NY,10005,212-555-0001,Alice Thompson,2019-01-15,HR_SYSTEM
+BR002,LA Downtown,LAD001,200 Wilshire Blvd,Los Angeles,CA,90010,310-555-0002,Bob Garcia,2019-03-01,HR_SYSTEM
+BR003,Chicago Loop,CHI001,300 Michigan Ave,Chicago,IL,60601,312-555-0003,Carol White,2019-06-01,HR_SYSTEM
+BR004,Houston Central,HOU001,400 Main St,Houston,TX,77002,713-555-0004,David Brown,2019-09-01,HR_SYSTEM
+BR005,Phoenix East,PHX001,500 Camelback Rd,Phoenix,AZ,85018,602-555-0005,Eva Martinez,2020-01-01,HR_SYSTEM

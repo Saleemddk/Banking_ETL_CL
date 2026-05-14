@@ -1,0 +1,5 @@
+account_id,customer_id,account_type,current_balance,currency
+A901,C001,CHECKING,1500.00,USD
+A902,C002,SAVINGS,-500.00,USD
+A903,C003,CHECKING,200.00,USD
+A904,C004,SAVINGS,-1200.00,USD
